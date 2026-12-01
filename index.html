@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lastro Carbono</title>
+<meta name="description" content="Diligência fundiária e ambiental para projetos de carbono de pequenos produtores. Em fase de ideação.">
+<meta property="og:title" content="Lastro Carbono">
+<meta property="og:description" content="Antes de vender o crédito, verificar a terra.">
+<meta name="theme-color" content="#10312b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2310312b'/%3E%3Cpath d='M7 9l11-3 8 9-6 11-12-4z' fill='%23f2c230'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#10312b;--mid:#48625b;--bg:#e9efec;--card:#fff;--line:#bccbc5;--gold:#f2c230;--ti:#7a3fa0;--def:#c4381f;--viz:#1f66b0;color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 Archivo,system-ui,sans-serif}
+.w{max-width:1120px;margin:0 auto;padding-left:20px;padding-right:20px}
+a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:3px solid #1f66b0;outline-offset:3px}
+h1,h2{font-stretch:112%;font-weight:750;letter-spacing:-.02em;line-height:1.08;text-wrap:balance;margin:0}
+h1{font-size:clamp(2.3rem,5.4vw,4rem)}h2{font-size:clamp(1.6rem,3.2vw,2.3rem);margin-bottom:24px}
+h3{margin:0 0 6px;font-size:1.15rem}p{margin:0 0 14px;max-width:62ch}
+.dark{background:var(--ink);color:#eef5f2}.dark :focus-visible{outline-color:var(--gold)}
+header .w{display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding-top:18px;padding-bottom:18px}
+.logo{display:flex;gap:10px;align-items:center;font-weight:750;font-stretch:112%;text-decoration:none;font-size:1.15rem}
+nav{display:flex;gap:20px;flex-wrap:wrap;font-size:.97rem}
+.hero{padding-top:36px;padding-bottom:60px}.hero>p{font-size:1.15rem;margin-top:18px;color:#c9dcd5}
+.demo{margin-top:34px;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);background:var(--card);color:var(--ink)}
+.map{background:#dde7dd;min-width:0}.map svg{display:block;width:100%;height:auto}
+.handle{cursor:grab;touch-action:none}.side{padding:22px}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+button{font:inherit;font-weight:600;padding:8px 14px;border:2px solid var(--ink);background:none;color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:#fff}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line)}
+.row b{font-variant-numeric:tabular-nums}.sw{display:inline-block;width:12px;height:12px;margin-right:8px}
+.verd{margin:16px 0 10px;padding:12px 14px;font-weight:650;background:#d6ecd9}
+.verd.m{background:#fbeab0}.verd.h{background:#f6cfc6}.fine{font-size:.88rem;color:var(--mid);margin:0}
+section{padding:64px 0}.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}
+.num{font-size:clamp(2.2rem,5vw,3.4rem);font-weight:780;font-stretch:115%;line-height:1;margin-bottom:10px;letter-spacing:-.02em}
+ol.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:56px 1fr;padding:20px 0;border-top:2px solid var(--ink)}
+ol.steps li::before{content:counter(s);font-size:1.7rem;font-weight:750;line-height:1.1}ol.steps p{margin:0}
+.alt{background:#fff}.svc{border-top:1px solid var(--line);padding:20px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px}.svc p{margin:0}
+.lim{padding-left:20px;margin:0}.lim li{margin-bottom:10px;max-width:58ch}
+table{border-collapse:collapse;width:100%}td{padding:12px 12px 12px 0;border-top:1px solid #35574f;vertical-align:top}td:first-child{white-space:nowrap;font-weight:650;color:var(--gold);width:130px}
+.cta{display:inline-block;background:var(--gold);color:var(--ink);font-weight:700;padding:13px 22px;text-decoration:none;margin-top:10px}
+footer{padding:26px 0;font-size:.9rem;color:var(--mid)}
+@media(max-width:760px){.demo,.two,.svc{grid-template-columns:minmax(0,1fr)}.svc{gap:6px}section{padding:48px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="dark">
+<header><div class="w">
+<a class="logo" href="#"><svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 8l13-5 10 12-7 13-14-5z" fill="#f2c230"/></svg>Lastro Carbono</a>
+<nav aria-label="Principal"><a href="#como">Como funciona</a><a href="#servicos">Serviços</a><a href="#estagio">Estágio</a><a href="#contato">Contato</a></nav>
+</div></header>
+<main class="w hero">
+<h1>Antes de vender o crédito, verificar a terra.</h1>
+<p>Estamos criando uma plataforma que usa imagens públicas de satélite, bases fundiárias e IA para qualificar projetos de carbono de pequenos produtores e conectá-los a empresas compradoras.</p>
+<div class="demo">
+<div class="map"><svg id="svg" viewBox="0 0 600 440" role="img" aria-label="Mapa ilustrativo com uma propriedade e três camadas de risco">
+<g stroke="#c5d4c6" fill="none"><path d="M0 120Q150 60 300 120T600 90M0 190Q150 130 300 200T600 170M0 270Q160 210 310 280T600 250M0 350Q160 300 320 360T600 330M0 420Q160 380 320 430T600 400"/></g>
+<g id="layers"></g><polygon id="area" fill="#f2c230" fill-opacity=".45" stroke="#10312b" stroke-width="3"/><g id="hs"></g></svg></div>
+<div class="side"><h3>Teste a triagem</h3>
+<div class="btns"><button type="button" data-p="0">Área A</button><button type="button" data-p="1">Área B</button><button type="button" data-p="2">Área C</button></div>
+<div id="rows"></div><div class="verd" id="verd" role="status"></div>
+<p class="fine">Simulação com mapa e áreas fictícios. A sobreposição é calculada no seu navegador: arraste os pontos para redesenhar a propriedade. Os limites de alerta são ilustrativos.</p></div>
+</div></main></div>
+
+<section><div class="w"><h2>Crédito sem terra regular não tem lastro</h2><div class="two">
+<div><div class="num">538 mil ha</div><p>Área grilada que a Polícia Federal disse ter comprovado na Operação Greenwashing, sobre venda ilegal de créditos de carbono. <a href="https://www.infomoney.com.br/?p=2487171">Reuters/InfoMoney, 2024</a></p></div>
+<div><div class="num">3,9 milhões</div><p>Estabelecimentos da agricultura familiar no Brasil. Nem todos são elegíveis a créditos; são o universo que queremos ajudar a entender e qualificar. <a href="https://biblioteca.ibge.gov.br/visualizacao/periodicos/3096/agro_2017_agricultura_familiar.pdf">IBGE, Censo Agro 2017</a></p></div>
+</div></div></section>
+
+<section class="alt" id="como"><div class="w"><h2>Como vai funcionar</h2><ol class="steps">
+<li><div><h3>Receber o perímetro</h3><p>O produtor ou desenvolvedor envia o limite da propriedade e os documentos.</p></div></li>
+<li><div><h3>Cruzar as bases</h3><p>Comparamos a área com dados fundiários e ambientais públicos e com o histórico de uso do solo.</p></div></li>
+<li><div><h3>Mostrar a evidência</h3><p>Cada alerta vem com sua origem. Casos críticos passam por revisão humana.</p></div></li>
+<li><div><h3>Conectar a compradores</h3><p>Áreas qualificadas são agrupadas e apresentadas a empresas em negociações privadas.</p></div></li>
+</ol></div></section>
+
+<section id="servicos"><div class="w"><h2>O que pretendemos oferecer</h2>
+<div class="svc"><h3>Diligência de projetos</h3><p>Relatório de risco fundiário e ambiental, cobrado por projeto. É por aqui que vamos começar.</p></div>
+<div class="svc"><h3>Monitoramento contínuo</h3><p>Painel por assinatura com alertas de mudança no uso do solo e histórico auditável.</p></div>
+<div class="svc"><h3>Conexão com compradores</h3><p>Agregação de pequenas áreas e apresentação a empresas, com taxa de sucesso, após parecer jurídico.</p></div>
+</div></section>
+
+<section class="alt"><div class="w"><h2>O que não fazemos</h2><ul class="lim">
+<li>Não emitimos nem certificamos créditos. A verificação final é independente.</li>
+<li>Não tratamos imagem de satélite ou cadastro autodeclarado como prova de propriedade.</li>
+<li>Não atuaremos em territórios tradicionais sem consulta livre, prévia e informada e repartição de benefícios.</li>
+<li>Não contamos como impacto reduções que ainda não foram verificadas.</li></ul></div></section>
+
+<section class="dark" id="estagio"><div class="w"><h2>Em que ponto estamos</h2><p>Ideação. Temos pesquisa de mercado e o desenho do serviço. Ainda não temos produto operando, clientes ou receita. As datas abaixo são metas.</p>
+<table><tbody><tr><td>Abr 2027</td><td>MVP da triagem</td></tr><tr><td>Jun 2027</td><td>Teste em um projeto real e parecer jurídico</td></tr><tr><td>Ago 2027</td><td>Piloto pago de diligência e cartas de intenção</td></tr><tr><td>Dez 2027</td><td>Início da venda do monitoramento</td></tr></tbody></table></div></section>
+
+<section id="contato"><div class="w"><h2>Produz, desenvolve ou compra carbono?</h2><p>Queremos ouvir quem vive o problema antes de construir. Conte como você avalia uma área ou um crédito hoje. A mensagem é pública no GitHub; não inclua dados pessoais.</p>
+<a class="cta" href="https://github.com/tarcioee/lastro-carbono/issues/new?title=Quero%20conversar%20sobre%20a%20Lastro%20Carbono">Abrir uma conversa</a></div></section>
+<footer><div class="w">Lastro Carbono. Projeto em fase de ideação. Este site não oferece créditos à venda nem investimento.</div></footer>
+<script>
+const L=[['Área protegida','--ti',[[420,0],[600,0],[600,190],[500,170],[430,90]]],['Desmatamento','--def',[[60,300],[170,270],[230,340],[180,420],[70,410]]],['Imóvel vizinho','--viz',[[250,250],[400,235],[430,360],[290,390]]]];
+const P=[[[80,70],[260,50],[330,150],[230,220],[100,190]],[[150,250],[300,220],[360,320],[260,400],[150,380]],[[340,60],[500,50],[530,180],[400,220],[330,150]]];
+const $=i=>document.getElementById(i),NS='http://www.w3.org/2000/svg',col=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+let a=[];const str=p=>p.map(q=>q.join()).join(' ');
+for(const [,c,p] of L){const e=document.createElementNS(NS,'polygon');e.setAttribute('points',str(p));e.setAttribute('fill',col(c));e.setAttribute('fill-opacity','.3');e.setAttribute('stroke',col(c));e.setAttribute('stroke-width','2');$('layers').append(e)}
+const inside=(x,y,p)=>{let r=false;for(let i=0,j=p.length-1;i<p.length;j=i++){const [xi,yi]=p[i],[xj,yj]=p[j];if((yi>y)!==(yj>y)&&x<(xj-xi)*(y-yi)/(yj-yi)+xi)r=!r}return r};
+function calc(){let t=0;const n=L.map(()=>0);for(let x=2;x<600;x+=4)for(let y=2;y<440;y+=4)if(inside(x,y,a)){t++;L.forEach((l,i)=>{if(inside(x,y,l[2]))n[i]++})}return n.map(v=>t?v/t*100:0)}
+function draw(){$('area').setAttribute('points',str(a));[...$('hs').children].forEach((h,i)=>{h.setAttribute('cx',a[i][0]);h.setAttribute('cy',a[i][1])});
+const r=calc();$('rows').innerHTML=L.map((l,i)=>`<div class="row"><span><span class="sw" style="background:var(${l[1]})"></span>${l[0]}</span><b>${r[i].toFixed(1).replace('.',',')}%</b></div>`).join('');
+const m=Math.max(...r),v=$('verd');v.className='verd '+(m>=10?'h':m>=1?'m':'');v.textContent=m>=10?'Alerta alto: esclarecer antes de seguir':m>=1?'Atenção: encaminhar para revisão humana':'Sem alerta nestas camadas'}
+function load(k){a=P[k].map(q=>[...q]);$('hs').innerHTML='';a.forEach((_,i)=>{const h=document.createElementNS(NS,'circle');h.setAttribute('r',11);h.setAttribute('fill','#fff');h.setAttribute('stroke','#10312b');h.setAttribute('stroke-width','3');h.setAttribute('class','handle');
+h.onpointerdown=e=>{h.setPointerCapture(e.pointerId);h.onpointermove=ev=>{const b=$('svg').getBoundingClientRect();a[i]=[Math.max(8,Math.min(592,(ev.clientX-b.left)/b.width*600)),Math.max(8,Math.min(432,(ev.clientY-b.top)/b.height*440))];draw()}};
+h.onpointerup=h.onpointercancel=()=>{h.onpointermove=null};$('hs').append(h)});
+document.querySelectorAll('[data-p]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.p==k));draw()}
+document.querySelectorAll('[data-p]').forEach(b=>{b.onclick=()=>load(+b.dataset.p)});load(0);
+</script>
+</body></html>
